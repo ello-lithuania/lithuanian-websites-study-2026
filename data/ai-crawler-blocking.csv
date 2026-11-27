@@ -1,0 +1,13 @@
+crawler,operator_purpose,blocked_all_sites_pct,blocked_ecommerce_pct
+Bytespider,ByteDance (TikTok) data collection,5.6,5.4
+Amazonbot,Amazon data collection,5.2,4.9
+GPTBot,OpenAI model training,4.8,4.2
+CCBot,Common Crawl archive,4.7,3.6
+ClaudeBot,Anthropic model training,4.6,3.9
+meta-externalagent,Meta AI,3.9,4.2
+Google-Extended,Gemini training and answers,2.9,1.8
+ChatGPT-User,ChatGPT user requests,1.7,0.8
+PerplexityBot,Perplexity search,1.4,0.0
+OAI-SearchBot,ChatGPT search,1.2,0.3
+Claude-SearchBot,Claude search,0.6,0.0
+Googlebot (reference),Google search,0.5,0.0

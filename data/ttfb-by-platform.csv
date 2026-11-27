@@ -1,0 +1,9 @@
+platform,sites,ttfb_median_s,within_0_8s_pct
+WooCommerce,173,0.30,78.0
+Magento,21,0.31,90.5
+Shopify,67,0.36,98.5
+WordPress (without WooCommerce),97,0.37,81.4
+Custom and other systems,478,0.41,85.6
+"Next.js, Nuxt and other JS frameworks",57,0.42,86.0
+OpenCart,47,0.55,78.7
+PrestaShop,125,0.67,60.8

@@ -1,0 +1,14 @@
+name: Publish to OpenML
+on: workflow_dispatch
+jobs:
+  openml:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install openml pandas
+      - run: python scripts/openml_upload.py
+        env:
+          OPENML_APIKEY: ${{ secrets.OPENML_APIKEY }}

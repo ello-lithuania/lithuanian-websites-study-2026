@@ -1,0 +1,10 @@
+indicator,all_sites_1093_pct,ecommerce_616_pct,other_business_406_pct,public_sector_71_pct
+Missing meta description,18.3,13.1,20.4,50.7
+Missing H1 heading,42.8,44.8,39.2,46.5
+Missing canonical tag,31.0,21.3,42.6,49.3
+All 6 basic SEO elements present,25.2,29.1,21.7,11.3
+Any JSON-LD structured data,58.3,75.3,38.4,23.9
+Organization schema,50.8,68.0,29.6,22.5
+LocalBusiness schema,8.7,13.3,3.0,1.4
+Complete Open Graph (title description image),43.9,48.4,40.4,25.4
+Sitemap found,76.9,84.6,67.5,64.8
