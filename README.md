@@ -12,6 +12,12 @@ Full article, methodology and sample limits (in Lithuanian): https://kokybiskasv
 | [`data/seo-elements-by-segment.csv`](data/seo-elements-by-segment.csv) | Basic on-page SEO elements and structured data by segment |
 | [`data/ttfb-by-platform.csv`](data/ttfb-by-platform.csv) | Server response time (TTFB) median and share of sites within 0.8 s, by platform |
 
+## Chart
+
+![Median time to first byte vs share of sites answering within 0.8 s, by platform](charts/ttfb-by-platform-rawgraphs.svg)
+
+Bubble chart of `data/ttfb-by-platform.csv` (bubble size = number of sites), made with [RAWGraphs](https://www.rawgraphs.io/).
+
 Values are percentages of sites in the segment unless the column name says otherwise. Only aggregated figures are published, no individual site names.
 
 ## Also published on
